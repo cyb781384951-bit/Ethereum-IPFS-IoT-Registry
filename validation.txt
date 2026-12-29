@@ -1,0 +1,36 @@
+Main: 1440 read-backs, 240 unique nonce trials
+Ablation: 810 writes
+Merkle: 180 registration writes, 150 positive proof txs; offline proof recomputation OK
+Structural validation OK: 2580 unique measured tx hashes
+PASS  complete run, fresh chain
+PASS  all 15 source hashes match the run manifest
+PASS  1440 read-back flags and CID checks, 810 ablation rows and 180 batch/reference rows
+PASS  30 rounds with six matched variants per input
+PASS  240 distinct nonces and digests, repeated only for matched variants
+PASS  write and read component sums
+PASS  shared encryption and local IPFS times within trials
+PASS  shared inputs for digest registries within ablation rounds
+PASS  Merkle registration accounting and 150 positive/negative flags
+PASS  2580 distinct measurement hashes
+PASS  58 additional distinct setup hashes and matching contract addresses, count agrees with end block
+PASS  main: all 240 summary rows recomputed
+PASS  merkle: all 45 summary rows recomputed
+PASS  ablation: all 18 summary rows recomputed
+optimizer                    off        on  change_on_vs_off_pct  on_vs_base_pct  on_vs_optimized_pct
+variant                                                                                              
+bytes32_unpacked        120476.4  119312.2             -0.966330      -28.219447            60.540210
+direct_onchain          848091.4  846385.8             -0.201110      409.202252          1038.852140
+hybrid_basic            167789.0  166218.0             -0.936295        0.000000           123.654184
+hybrid_optimized         75420.4   74319.2             -1.460082      -55.288116             0.000000
+optimized_gated          77681.4   76528.2             -1.484525      -53.959138             2.972314
+optimized_gated_unique  100154.4   98906.2             -1.246276      -40.496095            33.082972
+provchain_packed         75376.4   74278.2             -1.456955      -55.312782            -0.055167
+provchain_style         121662.4  120371.2             -1.061297      -27.582332            61.965145
+string_packed           122644.0  121071.0             -1.282574      -27.161318            62.906759
+                  variant  size_chi2        size_p  type_W    type_p  drift_rho   drift_p   size_p_Holm  type_p_Holm  drift_p_Holm
+0          direct_onchain      90.00  2.190570e-19   215.0  0.730342   0.053199  0.411970  1.314342e-18     1.000000      0.526395
+1            hybrid_basic       1.00  8.012520e-01   192.0  0.416130   0.153847  0.017071  1.000000e+00     1.000000      0.102429
+2        hybrid_optimized       6.52  8.887708e-02   156.0  0.119077  -0.104992  0.104690  3.555083e-01     0.595383      0.418761
+3         optimized_gated       7.32  6.236834e-02   164.0  0.164184  -0.080637  0.213232  3.118417e-01     0.656736      0.526395
+4  optimized_gated_unique       1.52  6.776621e-01   214.0  0.715133  -0.116175  0.072421  1.000000e+00     1.000000      0.362105
+5         provchain_style       5.40  1.447436e-01   118.0  0.017454   0.087745  0.175465  4.342307e-01     0.104722      0.526395

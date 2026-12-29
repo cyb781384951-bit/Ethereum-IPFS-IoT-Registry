@@ -1,0 +1,15 @@
+PASS  complete run, fresh chain
+PASS  all 15 source hashes match the run manifest
+PASS  1440 read-back flags and CID checks, 810 ablation rows and 180 batch/reference rows
+PASS  30 rounds with six matched variants per input
+PASS  240 distinct nonces and digests, repeated only for matched variants
+PASS  write and read component sums
+PASS  shared encryption and local IPFS times within trials
+PASS  shared inputs for digest registries within ablation rounds
+PASS  Merkle registration accounting and 150 positive/negative flags
+PASS  2580 distinct measurement hashes
+PASS  58 additional distinct setup hashes and matching contract addresses, count agrees with end block
+PASS  main: all 240 summary rows recomputed
+PASS  merkle: all 45 summary rows recomputed
+PASS  ablation: all 18 summary rows recomputed
+All checks are local file consistency tests. They do not authenticate receipts against a live chain.

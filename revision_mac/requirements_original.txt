@@ -1,0 +1,7 @@
+# Python 3.14.0 (实测环境)。分析脚本另需 scipy。
+web3==8.0.0
+py-solc-x==2.0.5
+pycryptodome==3.23.0
+requests
+base58==2.1.1
+scipy

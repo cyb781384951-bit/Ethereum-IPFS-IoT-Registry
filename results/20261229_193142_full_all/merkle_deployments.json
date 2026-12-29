@@ -1,0 +1,32 @@
+[
+  {
+    "variant": "hybrid_optimized",
+    "optimizer": "on",
+    "address": "0x44b493A5d9dd4F1E2483e56d08be741b3B9f7832",
+    "deployment_tx": "0xa260f522d6fa61271e0fcfb0daea8f2977236ad04029cfb0ce0aaeae0ba47803",
+    "deployment_gas": 406371,
+    "gateway_setup": null,
+    "warmup": {
+      "tx_hash": "0x047e18af7ffe1ae5a9789cf270db57790695471116dca858daabb6a6f55c2de1",
+      "gas_used": 91422,
+      "chain_ms": 64.824872,
+      "block": 2306,
+      "calldata_zero_bytes": 32
+    }
+  },
+  {
+    "variant": "merkle_batch",
+    "optimizer": "on",
+    "address": "0xdC744E20a9BE60E0109271143e1775c47eBD68d3",
+    "deployment_tx": "0x29f14040ad2bfb08ce81398fdf6c5c3fd6ac51ef8d948db8b06863e742df9557",
+    "deployment_gas": 354290,
+    "gateway_setup": null,
+    "warmup": {
+      "tx_hash": "0x6a4af0580e032082a229ed8ca8a0a29e8efb83979cc7f3cb7d67d209997cc5f8",
+      "gas_used": 68534,
+      "chain_ms": 55.907368,
+      "block": 2308,
+      "calldata_zero_bytes": 31
+    }
+  }
+]

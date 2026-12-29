@@ -1,0 +1,104 @@
+[
+  {
+    "variant": "direct_onchain",
+    "optimizer": "on",
+    "address": "0x1DcD6b007D46e4c02B3eE55b020b19b06C0e8919",
+    "deployment_tx": "0x551f99fd1c5a6ee981497629cca03eddaf8b7b69dae0b505e80600cf459f2eaa",
+    "deployment_gas": 401880,
+    "gateway_setup": null,
+    "warmup": {
+      "tx_hash": "0x521308c063605ce9a679e985d5f2bbba2750d489edfa89796ab366990479c407",
+      "gas_used": 137183,
+      "chain_ms": 108.202531,
+      "block": 2,
+      "calldata_zero_bytes": 172
+    }
+  },
+  {
+    "variant": "hybrid_basic",
+    "optimizer": "on",
+    "address": "0x27867B94eD0fcAccd48f886da1236F605C2c8c31",
+    "deployment_tx": "0xc5e20ffe93f93b1e6c63265b2ca875ecb86e80391fbef34c226759f1ea4e6bdd",
+    "deployment_gas": 571785,
+    "gateway_setup": null,
+    "warmup": {
+      "tx_hash": "0x75962ef909f32c2211e812e449532a37a37b3742f3d597ee9290a118de08905c",
+      "gas_used": 183318,
+      "chain_ms": 114.035453,
+      "block": 4,
+      "calldata_zero_bytes": 164
+    }
+  },
+  {
+    "variant": "hybrid_optimized",
+    "optimizer": "on",
+    "address": "0x832d16178E551e6a7D8C5162cEa0413C6F8D3F12",
+    "deployment_tx": "0x47e87db77525bd05e618808599fcfb87d95ddb03aaf5fd0d16c15a002a3ceefe",
+    "deployment_gas": 406371,
+    "gateway_setup": null,
+    "warmup": {
+      "tx_hash": "0x4a4faa073d8bc18f03d94dc147eb4fc2a142a7a27c460092c48348834ebafa6f",
+      "gas_used": 91422,
+      "chain_ms": 67.029293,
+      "block": 6,
+      "calldata_zero_bytes": 32
+    }
+  },
+  {
+    "variant": "provchain_style",
+    "optimizer": "on",
+    "address": "0x7b9A384d37C910aAFfac4c796A971cEce3A9427a",
+    "deployment_tx": "0x6c0d961b65ade675aeddc9014bc20f6b2f0446edc5754ff63bcb765de7e9fc0e",
+    "deployment_gas": 360142,
+    "gateway_setup": null,
+    "warmup": {
+      "tx_hash": "0xf2387afc4110e251a08df495a3f3bd141e0170c9daf44dad21d3c1951fd1c3ce",
+      "gas_used": 137474,
+      "chain_ms": 71.436954,
+      "block": 8,
+      "calldata_zero_bytes": 88
+    }
+  },
+  {
+    "variant": "optimized_gated",
+    "optimizer": "on",
+    "address": "0xc99F016397Ab9c63FAA78605Cd2edcD23BdE1EB6",
+    "deployment_tx": "0x8b5662294d38e78dd2a13b1e4678c9d020da26baf5e3f1507749bba61b51d23f",
+    "deployment_gas": 490746,
+    "gateway_setup": {
+      "tx_hash": "0xd03eac7c12dbdce7c92ed101437b166be2e7b4b54bc5a58ad5e6f441ca2ef4a2",
+      "gas_used": 47255,
+      "chain_ms": 60.345036,
+      "block": 10,
+      "calldata_zero_bytes": 12
+    },
+    "warmup": {
+      "tx_hash": "0x6409fc5a50628a95dc127080987c82074cbae3fdf41a3de1267831e88e94368f",
+      "gas_used": 93631,
+      "chain_ms": 63.516393,
+      "block": 11,
+      "calldata_zero_bytes": 32
+    }
+  },
+  {
+    "variant": "optimized_gated_unique",
+    "optimizer": "on",
+    "address": "0x0f51361F15Bed470B10BD687E5eb96D02BF806bA",
+    "deployment_tx": "0xefeb320584a8eb28d8b74fd3ea12ec8fb91f1f03e34a546de4b25802f4af8c24",
+    "deployment_gas": 516051,
+    "gateway_setup": {
+      "tx_hash": "0xfe0edf22339ae9cb4984544d24b8cd4673894fbc41d67e34dd54d29f4b1ab1f1",
+      "gas_used": 47255,
+      "chain_ms": 45.518313,
+      "block": 13,
+      "calldata_zero_bytes": 12
+    },
+    "warmup": {
+      "tx_hash": "0x0d9793787515990a58623c8ee4874de264faafc5db16400b9c0b02a32070744c",
+      "gas_used": 116009,
+      "chain_ms": 73.394824,
+      "block": 14,
+      "calldata_zero_bytes": 32
+    }
+  }
+]

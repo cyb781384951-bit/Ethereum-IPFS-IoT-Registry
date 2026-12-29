@@ -1,0 +1,5 @@
+PASS  62 receipts, 50 measured writes, 10 randomized rounds, 40 record reads and 10 reconstructed proof checks
+Measured fees, test ETH 0.017054737344678432
+All fees including setup, test ETH 0.035180107783257757
+Reduction vs base, percent 63.83114847002033835895046013
+Offline file audit only. Run recheck_rpc.py for public receipt queries.
